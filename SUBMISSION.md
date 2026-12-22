@@ -129,7 +129,3 @@ The region report has 120 rows (10 regions × 12 months). The customer region is
 7. **Separate Finance reconciliation**: Run the finance bridge as a separate pipeline triggered after the gold layer completes, with its own quality gates.
 8. **Column-level lineage**: Use Unity Catalog lineage to trace which raw columns feed each gold metric.
 
-## Screen recording
-
-[[3 Minutes Recording Demonstration](https://www.loom.com/share/e4be1126e31f4682ac12c8c54196cdf5)]
-
